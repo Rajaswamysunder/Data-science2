@@ -32,9 +32,10 @@ Hi! I'm **Rajaswamy**, a passionate Data Science enthusiast with expertise in Ma
 | 03 | [Heart Disease Prediction](./Heart%20Disease%20Prediction/) | Classification | SVM, KNN, Random Forest | ✅ Complete |
 | 04 | [Customer Churn Prediction](./Customer%20Churn%20Prediction/) | Classification | XGBoost, Neural Network | ✅ Complete |
 | 05 | [Sentiment Analysis](./Sentiment%20Analysis/) | NLP | NLTK, Transformers | ✅ Complete |
-| 06 | [Stock Price Prediction](./Stock%20Price%20Prediction/) | Time Series | LSTM, ARIMA | 🚧 In Progress |
-| 07 | [Image Classification](./Image%20Classification/) | Computer Vision | CNN, TensorFlow | 🚧 In Progress |
-| 08 | [Recommendation System](./Recommendation%20System/) | Recommendation | Collaborative Filtering | 📋 Planned |
+| 06 | [Store Sales Forecasting](./Store%20Sales%20Forecasting/) | Time Series | ARIMA, Prophet, Streamlit | ✅ Complete |
+| 07 | [Stock Price Prediction](./Stock%20Price%20Prediction/) | Time Series | LSTM, ARIMA | 🚧 In Progress |
+| 08 | [Image Classification](./Image%20Classification/) | Computer Vision | CNN, TensorFlow | 🚧 In Progress |
+| 09 | [Recommendation System](./Recommendation%20System/) | Recommendation | Collaborative Filtering | 📋 Planned |
 
 ---
 
@@ -77,6 +78,11 @@ Data-Science-Projects/
 │   ├── data/
 │   ├── notebooks/
 │   └── models/
+├── Store Sales Forecasting/
+│   ├── README.md
+│   ├── data/
+│   ├── notebooks/
+│   └── src/
 ├── Sentiment Analysis/
 │   ├── README.md
 │   ├── data/
